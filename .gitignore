@@ -1,12 +1,19 @@
+# Python bytecode & cache
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments & secrets
 venv/
 .venv/
-.ipynb_checkpoints/
-# Ignore generated SQLite databases
-*.db
+.env
 
-#Operating system
+# Jupyter & local databases
+.ipynb_checkpoints/
+*.db
+*.sqlite3
+
+# Operating system
 .DS_Store
 Thumbs.db
 
