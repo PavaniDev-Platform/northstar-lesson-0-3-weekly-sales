@@ -1,0 +1,16 @@
+Weekly Sales Report
+-------------------------------
+Week 1:12450,Below average
+Week 2:14120,Below average
+Week 3:9875,Below average
+Week 4:15340,Above average
+Week 5:18200,Above average
+Week 6:16890,Above average
+Week 7:11430,Below average
+Week 8:21500,Above average
+-------------------------------
+Total Revenue:119,805
+Average Sales:14,975.625
+Maximum Sales:Week 8:21500
+Minimum Sales:Week 1:9875
+Growth Weeks:['Week 2', 'Week 4', 'Week 5', 'Week 8']
